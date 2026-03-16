@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Wanderlust Escapes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                    <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Wanderlust Escapes</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=90');"></div>
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1 class="page-title">About Us</h1>
+            <p class="page-subtitle">Crafting extraordinary travel experiences since 2015</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="our-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">Journey of a Thousand Miles</h2>
+                    <p>Wanderlust Escapes was born from a simple belief: travel should be transformative, not transactional. Founded in 2015 by a group of passionate explorers, we set out to create a travel agency that goes beyond itineraries and bookings.</p>
+                    <p>Our founders spent years traveling the globe, discovering hidden gems, building relationships with local communities, and understanding what makes a journey truly unforgettable. Today, we bring that expertise to every trip we plan.</p>
+                    <p>With over 10,000 happy travelers and counting, we've expanded our reach to 50+ countries while maintaining the personalized touch that defines our service. Every destination we curate, every hotel we partner with, and every experience we offer is personally vetted by our team.</p>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=90" alt="Our Journey">
+                    <div class="story-stats"><br>
+                        <div class="stat-item">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Happy Travelers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Countries</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Destinations</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="mission-values">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-subtitle">What Drives Us</span>
+                <h2 class="section-title">Our Mission & Values</h2>
+            </div>
+
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <h3>Authentic Experiences</h3>
+                    <p>We believe in creating genuine connections with local cultures, moving beyond tourist traps to discover the heart of every destination.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Personalized Service</h3>
+                    <p>Every traveler is unique. We take time to understand your dreams, preferences, and travel style to craft the perfect journey.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">♻️</div>
+                    <h3>Sustainable Travel</h3>
+                    <p>We're committed to responsible tourism that benefits local communities and preserves destinations for future generations.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">⭐</div>
+                    <h3>Excellence Always</h3>
+                    <p>From planning to execution, we maintain the highest standards in every aspect of your travel experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-subtitle">Meet The Experts</span>
+                <h2 class="section-title">Our Travel Specialists</h2>
+                <p class="section-description">A passionate team of travel experts with over 100 years of combined experience</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=90" alt="Sarah Thompson">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Sarah Thompson</h3>
+                        <p class="team-role">Founder & CEO</p>
+                        <p class="team-bio">25+ years exploring Asia, Europe, and the Americas. Specializes in luxury and adventure travel.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=90" alt="Michael Chen">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Michael Chen</h3>
+                        <p class="team-role">Director of Operations</p>
+                        <p class="team-bio">Expert in Asian destinations with deep connections to local guides and authentic experiences.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&q=90" alt="Elena Rodriguez">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Elena Rodriguez</h3>
+                        <p class="team-role">European Travel Specialist</p>
+                        <p class="team-bio">Born in Barcelona, lived in 12 countries. Your guide to hidden European treasures.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=90" alt="James Williams">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">James Williams</h3>
+                        <p class="team-role">Adventure Travel Expert</p>
+                        <p class="team-bio">Mountaineer and explorer specializing in off-the-beaten-path adventures worldwide.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=90" alt="Priya Patel">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Priya Patel</h3>
+                        <p class="team-role">Luxury Travel Consultant</p>
+                        <p class="team-bio">Curator of extraordinary luxury experiences across the globe's finest destinations.</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=90" alt="David Park">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">David Park</h3>
+                        <p class="team-role">Family Travel Specialist</p>
+                        <p class="team-bio">Creating magical family memories with kid-friendly adventures around the world.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <div class="why-content">
+                <div class="why-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=90" alt="Why Choose Us">
+                </div>
+                <div class="why-text">
+                    <span class="section-subtitle">Why Choose Us</span>
+                    <h2 class="section-title">What Sets Us Apart</h2>
+                    
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h3>Personally Vetted Experiences</h3>
+                                <p>Every destination, hotel, and activity is tested by our team before we recommend it.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h3>24/7 Travel Concierge</h3>
+                                <p>Round-the-clock support ensures you're never alone, wherever you are in the world.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h3>Local Partnerships</h3>
+                                <p>Deep relationships with local guides and communities for authentic experiences.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h3>Flexible Planning</h3>
+                                <p>We adapt to your changing needs, even mid-journey, to ensure perfect experiences.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="btn btn-primary">Start Planning Your Journey</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-subtitle">Recognition</span>
+                <h2 class="section-title">Awards & Certifications</h2>
+            </div>
+
+            <div class="awards-grid">
+                <div class="award-item">
+                    <div class="award-icon">🏆</div>
+                    <h4>Best Travel Agency 2023</h4>
+                    <p>Travel Excellence Awards</p>
+                </div>
+
+                <div class="award-item">
+                    <div class="award-icon">⭐</div>
+                    <h4>5-Star Rating</h4>
+                    <p>Trustpilot Reviews</p>
+                </div>
+
+                <div class="award-item">
+                    <div class="award-icon">🌿</div>
+                    <h4>Sustainable Tourism</h4>
+                    <p>Green Travel Certified</p>
+                </div>
+
+                <div class="award-item">
+                    <div class="award-icon">💎</div>
+                    <h4>Luxury Travel Specialist</h4>
+                    <p>Virtuoso Member</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Let's Create Your Next Adventure</h2>
+                <p class="cta-description">Join thousands of satisfied travelers who trust us with their dream vacations</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Contact Us Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                        </svg>
+                        <span>Wanderlust Escapes</span>
+                    </div>
+                    <p class="footer-description">Creating unforgettable journeys to the world's most extraordinary destinations since 2015.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📧 info@wanderlustescapes.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Lane, NY 10001</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Escapes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Escapes | Curated Travel Experiences</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                    <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Wanderlust Escapes</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=90');">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=90');">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=90');">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-subtitle">Discover Your Next</span>
+                <span class="hero-main">Adventure</span>
+            </h1>
+            <p class="hero-description">Curated journeys to the world's most extraordinary destinations</p>
+            <div class="hero-buttons">
+                <a href="destinations.html" class="btn btn-primary">Explore Destinations</a>
+                <a href="contact.html" class="btn btn-secondary">Plan Your Trip</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev" id="prevSlide" aria-label="Previous slide">‹</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn next" id="nextSlide" aria-label="Next slide">›</button>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="featured-destinations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Handpicked Experiences</span>
+                <h2 class="section-title">Featured Destinations</h2>
+                <p class="section-description">Explore our most sought-after destinations, carefully curated for unforgettable experiences</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <article class="destination-card large">
+                    <div class="destination-image">
+                        <img src="https://greeceinsiders.travel/wp-content/uploads/2025/03/Santorini_feature-scaled.jpg" alt="Santorini Greece">
+                        <div class="destination-overlay"></div>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-tag">Mediterranean</div>
+                        <h3 class="destination-title">Santorini</h3>
+                        <p class="destination-location">Greece</p>
+                        <p class="destination-description">White-washed villages perched on volcanic cliffs overlooking the Aegean Sea</p>
+                        <div class="destination-footer">
+                            <span class="destination-price">From $2,499</span>
+                            <a href="destinations.html" class="destination-link">Discover →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://www.outlooktravelmag.com/media/bali-1-1679062958.profileImage.2x-1536x884.webp" alt="Bali Indonesia">
+                        <div class="destination-overlay"></div>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-tag">Tropical Paradise</div>
+                        <h3 class="destination-title">Bali</h3>
+                        <p class="destination-location">Indonesia</p>
+                        <p class="destination-description">Ancient temples, lush rice terraces, and pristine beaches</p>
+                        <div class="destination-footer">
+                            <span class="destination-price">From $1,899</span>
+                            <a href="destinations.html" class="destination-link">Discover →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://pictures.altai-travel.com/1920x0/lakes-in-patagonian-national-park-shutterstock-2344.jpg" alt="Patagonia">
+                        <div class="destination-overlay"></div>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-tag">Adventure</div>
+                        <h3 class="destination-title">Patagonia</h3>
+                        <p class="destination-location">Argentina & Chile</p>
+                        <p class="destination-description">Dramatic glaciers and untamed wilderness</p>
+                        <div class="destination-footer">
+                            <span class="destination-price">From $3,299</span>
+                            <a href="destinations.html" class="destination-link">Discover →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://img.static-kl.com/transform/216337e7-bfe5-4aa6-9c9e-180c3e5ac6a2/" alt="Tokyo Japan">
+                        <div class="destination-overlay"></div>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-tag">Cultural</div>
+                        <h3 class="destination-title">Tokyo</h3>
+                        <p class="destination-location">Japan</p>
+                        <p class="destination-description">Where ancient traditions meet cutting-edge innovation</p>
+                        <div class="destination-footer">
+                            <span class="destination-price">From $2,799</span>
+                            <a href="destinations.html" class="destination-link">Discover →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="destination-card large">
+                    <div class="destination-image">
+                        <img src="https://afar.brightspotcdn.com/dims4/default/3da8482/2147483647/strip/true/crop/3000x1500+0+369/resize/1440x720!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2Fb2%2Ff4%2F9a1ebe3f427f8e5eb937f8df8998%2Ftravelguides-maldives-videomediastudioeurope-shutterstock.jpg" alt="Maldives">
+                        <div class="destination-overlay"></div>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-tag">Luxury Resort</div>
+                        <h3 class="destination-title">Maldives</h3>
+                        <p class="destination-location">Indian Ocean</p>
+                        <p class="destination-description">Overwater villas and crystal-clear turquoise lagoons</p>
+                        <div class="destination-footer">
+                            <span class="destination-price">From $4,599</span>
+                            <a href="destinations.html" class="destination-link">Discover →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Offer</span>
+                <h2 class="section-title">Tailored Travel Services</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Custom Itineraries</h3>
+                    <p class="service-description">Personalized travel plans designed around your preferences, pace, and budget</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">24/7 Support</h3>
+                    <p class="service-description">Round-the-clock travel concierge service wherever you are in the world</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Expert Guides</h3>
+                    <p class="service-description">Local guides who bring destinations to life with authentic insights</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Premium Accommodations</h3>
+                    <p class="service-description">Hand-selected hotels, resorts, and unique stays for every journey</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Client Stories</span>
+                <h2 class="section-title">What Travelers Say</h2>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Wanderlust Escapes planned our dream honeymoon to Bali. Every detail was perfect, from the private villa to the cultural experiences. We couldn't have asked for more!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Sarah & James Mitchell</h4>
+                            <p>Bali Honeymoon Package</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The attention to detail and personalized service was exceptional. Our family trip to Japan was seamless, and the kids still talk about it six months later!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>David Chen</h4>
+                            <p>Japan Family Adventure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"As a solo traveler, I appreciated the carefully curated experiences and the peace of mind knowing I had 24/7 support. Patagonia exceeded all expectations!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Emma Rodriguez</h4>
+                            <p>Patagonia Solo Trek</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-nav">
+                <button class="testimonial-prev" id="testimonialPrev">‹</button>
+                <button class="testimonial-next" id="testimonialNext">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Start Your Journey?</h2>
+                <p class="cta-description">Let us create a personalized travel experience just for you</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                        </svg>
+                        <span>Wanderlust Escapes</span>
+                    </div>
+                    <p class="footer-description">Creating unforgettable journeys to the world's most extraordinary destinations since 2015.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📧 info@wanderlustescapes.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Lane, NY 10001</li>
+                    </ul>
+                </div>
+
+                      <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+                
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Escapes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

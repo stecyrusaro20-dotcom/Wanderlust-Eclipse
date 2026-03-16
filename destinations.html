@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Wanderlust Escapes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                    <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">Wanderlust Escapes</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+                <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=90');"></div>
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1 class="page-title">Explore Destinations</h1>
+            <p class="page-subtitle">Curated travel packages to extraordinary places</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All Destinations</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="beach">Beach</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-section">
+        <div class="container">
+            <div class="destinations-full-grid">
+                <!-- Santorini -->
+                <article class="destination-detail-card" data-category="luxury beach">
+                    <div class="destination-detail-image">
+                        <img src="https://greeceinsiders.travel/wp-content/uploads/2021/02/Santorini-Oia.jpg" alt="Santorini Greece">
+                        <div class="destination-badge">Best Seller</div>
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🏖️ Beach & Luxury</span>
+                            <span class="destination-duration">7 Days / 6 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Santorini Paradise</h3>
+                        <p class="destination-location">🌍 Greece</p>
+                        <p class="destination-detail-desc">Experience the magic of Santorini's iconic white-washed villages, stunning sunsets, and volcanic beaches. Includes luxury accommodation, wine tasting tours, and private sailing.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 6 nights in 5-star cave hotel</li>
+                                <li>✓ Daily breakfast & 3 dinners</li>
+                                <li>✓ Private sunset sailing cruise</li>
+                                <li>✓ Wine tasting at 3 wineries</li>
+                                <li>✓ Airport transfers</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$2,499</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Santorini Paradise', 2499)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Bali -->
+                <article class="destination-detail-card" data-category="cultural beach">
+                    <div class="destination-detail-image">
+                        <img src="https://www.outlooktravelmag.com/media/bali-1-1679062958.profileImage.2x-1536x884.webp" alt="Bali Indonesia">
+                        <div class="destination-badge popular">Popular</div>
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🎭 Cultural & Beach</span>
+                            <span class="destination-duration">10 Days / 9 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Bali Cultural Journey</h3>
+                        <p class="destination-location">🌍 Indonesia</p>
+                        <p class="destination-detail-desc">Immerse yourself in Bali's rich culture with temple visits, traditional dance performances, rice terrace treks, and relaxation at beautiful beaches and luxury resorts.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 9 nights mixed accommodations</li>
+                                <li>✓ Daily breakfast & cultural meals</li>
+                                <li>✓ Temple tours with guide</li>
+                                <li>✓ Traditional cooking class</li>
+                                <li>✓ Spa & wellness sessions</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$1,899</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Bali Cultural Journey', 1899)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Patagonia -->
+                <article class="destination-detail-card" data-category="adventure">
+                    <div class="destination-detail-image">
+                        <img src="https://pictures.altai-travel.com/1920x0/lakes-in-patagonian-national-park-shutterstock-2344.jpg" alt="Patagonia">
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🏔️ Adventure</span>
+                            <span class="destination-duration">12 Days / 11 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Patagonia Explorer</h3>
+                        <p class="destination-location">🌍 Argentina & Chile</p>
+                        <p class="destination-detail-desc">Trek through dramatic landscapes, witness massive glaciers, and explore the untamed wilderness of Patagonia. Perfect for adventure seekers and nature lovers.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 11 nights lodges & camps</li>
+                                <li>✓ All meals during trek</li>
+                                <li>✓ Expert trekking guides</li>
+                                <li>✓ Glacier boat tours</li>
+                                <li>✓ All park entrance fees</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$3,299</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Patagonia Explorer', 3299)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tokyo -->
+                <article class="destination-detail-card" data-category="cultural">
+                    <div class="destination-detail-image">
+                        <img src="https://lp-cms-production.imgix.net/2025-07/shutterstock247901467.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop" alt="Tokyo Japan">
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🎎 Cultural</span>
+                            <span class="destination-duration">8 Days / 7 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Tokyo & Kyoto Discovery</h3>
+                        <p class="destination-location">🌍 Japan</p>
+                        <p class="destination-detail-desc">Experience the perfect blend of ancient traditions and modern innovation. Visit historic temples, explore bustling Tokyo, and immerse in Japanese culture.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 7 nights premium hotels</li>
+                                <li>✓ Daily breakfast & 4 dinners</li>
+                                <li>✓ Bullet train experience</li>
+                                <li>✓ Tea ceremony & kimono</li>
+                                <li>✓ Guided city tours</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$2,799</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Tokyo & Kyoto Discovery', 2799)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Maldives -->
+                <article class="destination-detail-card" data-category="luxury beach">
+                    <div class="destination-detail-image">
+                        <img src="https://afar.brightspotcdn.com/dims4/default/3da8482/2147483647/strip/true/crop/3000x1500+0+369/resize/1440x720!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2Fb2%2Ff4%2F9a1ebe3f427f8e5eb937f8df8998%2Ftravelguides-maldives-videomediastudioeurope-shutterstock.jpg" alt="Maldives">
+                        <div class="destination-badge luxury">Luxury</div>
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🏝️ Luxury Beach</span>
+                            <span class="destination-duration">7 Days / 6 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Maldives Luxury Escape</h3>
+                        <p class="destination-location">🌍 Indian Ocean</p>
+                        <p class="destination-detail-desc">Ultimate luxury in an overwater villa with crystal-clear lagoons, world-class diving, and unparalleled privacy. The perfect romantic getaway or honeymoon destination.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 6 nights overwater villa</li>
+                                <li>✓ All-inclusive dining</li>
+                                <li>✓ Private seaplane transfers</li>
+                                <li>✓ Couples spa treatment</li>
+                                <li>✓ Water sports & diving</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$4,599</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Maldives Luxury Escape', 4599)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Iceland -->
+                <article class="destination-detail-card" data-category="adventure">
+                    <div class="destination-detail-image">
+                        <img src="https://www.authenticvacations.com/wp-content/uploads/2023/08/Reykjavik3-850x450-1.jpg" alt="Iceland">
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">❄️ Adventure</span>
+                            <span class="destination-duration">9 Days / 8 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Iceland Northern Lights</h3>
+                        <p class="destination-location">🌍 Iceland</p>
+                        <p class="destination-detail-desc">Chase the Northern Lights, explore ice caves, relax in geothermal pools, and discover waterfalls and volcanic landscapes in this land of fire and ice.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 8 nights boutique hotels</li>
+                                <li>✓ Daily breakfast included</li>
+                                <li>✓ Northern Lights tours</li>
+                                <li>✓ Blue Lagoon entry</li>
+                                <li>✓ 4x4 rental vehicle</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$2,999</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Iceland Northern Lights', 2999)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Safari -->
+                <article class="destination-detail-card" data-category="adventure">
+                    <div class="destination-detail-image">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=90" alt="African Safari">
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🦁 Adventure</span>
+                            <span class="destination-duration">10 Days / 9 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">African Safari Adventure</h3>
+                        <p class="destination-location">🌍 Kenya & Tanzania</p>
+                        <p class="destination-detail-desc">Witness the Great Migration, encounter the Big Five, and experience the magic of African wildlife in their natural habitat with expert guides.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 9 nights luxury lodges</li>
+                                <li>✓ All meals & drinks</li>
+                                <li>✓ Daily game drives</li>
+                                <li>✓ Hot air balloon safari</li>
+                                <li>✓ Park fees & guides</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$5,299</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('African Safari Adventure', 5299)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Peru -->
+                <article class="destination-detail-card" data-category="cultural adventure">
+                    <div class="destination-detail-image">
+                        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&q=90" alt="Machu Picchu Peru">
+                    </div>
+                    <div class="destination-detail-content">
+                        <div class="destination-meta">
+                            <span class="destination-category">🏛️ Cultural & Adventure</span>
+                            <span class="destination-duration">11 Days / 10 Nights</span>
+                        </div>
+                        <h3 class="destination-detail-title">Peru & Machu Picchu</h3>
+                        <p class="destination-location">🌍 Peru</p>
+                        <p class="destination-detail-desc">Trek the Inca Trail to Machu Picchu, explore Cusco's colonial charm, and cruise Lake Titicaca. An unforgettable journey through ancient civilizations.</p>
+                        
+                        <div class="package-includes">
+                            <h4>Package Includes:</h4>
+                            <ul>
+                                <li>✓ 10 nights hotels & camps</li>
+                                <li>✓ All meals during trek</li>
+                                <li>✓ Inca Trail permits</li>
+                                <li>✓ Expert guides & porters</li>
+                                <li>✓ Lake Titicaca cruise</li>
+                            </ul>
+                        </div>
+
+                        <div class="destination-detail-footer">
+                            <div class="price-info">
+                                <span class="price-label">Starting from</span>
+                                <span class="price-amount">$3,499</span>
+                                <span class="price-note">per person</span>
+                            </div>
+                            <button class="btn btn-primary book-btn" onclick="showBookingModal('Peru & Machu Picchu', 3499)">Book Now</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+            <h2 class="modal-title">Reserve Your Journey</h2>
+            <p class="modal-subtitle" id="modalDestination"></p>
+            
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="travelers">Number of Travelers *</label>
+                        <select id="travelers" name="travelers" required>
+                            <option value="">Select...</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5+">5+ People</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="travelDate">Preferred Travel Date *</label>
+                        <input type="date" id="travelDate" name="travelDate" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="specialRequests">Special Requests</label>
+                    <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requirements or preferences..."></textarea>
+                </div>
+
+                <div class="form-summary">
+                    <div class="summary-item">
+                        <span>Package:</span>
+                        <span id="summaryPackage"></span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Price per person:</span>
+                        <span id="summaryPrice"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                            <path d="M25 10 L25 40 M15 15 L35 35 M15 35 L35 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="25" cy="25" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M25 17 L28 22 L25 25 L22 22 Z" fill="currentColor"/>
+                        </svg>
+                        <span>Wanderlust Escapes</span>
+                    </div>
+                    <p class="footer-description">Creating unforgettable journeys to the world's most extraordinary destinations since 2015.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📧 info@wanderlustescapes.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Lane, NY 10001</li>
+                    </ul>
+                </div>
+
+                   <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wanderlust Escapes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
